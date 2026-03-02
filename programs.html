@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Programs | Teach For Employability Skills Foundation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/programs.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar">
+    <div class="logo" onclick="navigateTo('index')">
+        <img src="assets/images/tfes-logo.jpg" alt="Teach For Employability Skills Foundation Logo" class="logo-img">
+    </div>
+    <ul class="nav-links" id="navLinks">
+        <li><a onclick="navigateTo('index')">Home</a></li>
+        <li><a onclick="navigateTo('about')">About Us</a></li>
+        <li><a onclick="navigateTo('programs')" class="active">Our Programs</a></li>
+        <li><a onclick="navigateTo('impact')">Our Impact</a></li>
+        <li><a onclick="navigateTo('blog')">Blog</a></li>
+        <li><a onclick="navigateTo('calendar')">Training Calendar</a></li>
+        <li><a onclick="navigateTo('contact')">Contact</a></li>
+        <li><a onclick="navigateTo('donate')" class="nav-donate">Donate</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+    </button>
+</nav>
+<div class="mob-menu" id="mobMenu">
+    <a onclick="navigateTo('index');closeMob()">Home</a>
+    <a onclick="navigateTo('about');closeMob()">About Us</a>
+    <a onclick="navigateTo('programs');closeMob()">Our Programs</a>
+    <a onclick="navigateTo('impact');closeMob()">Our Impact</a>
+    <a onclick="navigateTo('blog');closeMob()">Blog</a>
+    <a onclick="navigateTo('calendar');closeMob()">Training Calendar</a>
+    <a onclick="navigateTo('contact');closeMob()">Contact Us</a>
+    <a onclick="navigateTo('donate');closeMob()" style="color:var(--orange);font-weight:700;">Donate Now</a>
+</div>
+
+<!-- PROGRAMS PAGE CONTENT -->
+<div class="page active" id="page-programs">
+    <!-- Page Hero -->
+    <div class="page-hero" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80'); background-size: cover; background-position: center;">
+        <div class="page-hero-inner">
+            <div class="breadcrumb" onclick="navigateTo('index')">Home / <span>Our Programs</span></div>
+            <h1>Programs That<br>Actually Get You Hired</h1>
+            <p>Six distinct programs covering every stage of your employability journey. Practical, proven, and free to eligible participants across the FCT.</p>
+        </div>
+    </div>
+
+    <!-- Program Categories Filter -->
+    <div class="categories-section">
+        <div class="sec-inner">
+            <div class="tag">Find Your Path</div>
+            <h2 class="sec-title">Choose Your Program</h2>
+            <p class="sec-sub">Each program is designed around real employer demand — not outdated theory.</p>
+            
+            <div class="category-tabs">
+                <button class="category-tab active" onclick="filterPrograms('all')">All Programs</button>
+                <button class="category-tab" onclick="filterPrograms('foundation')">Foundation</button>
+                <button class="category-tab" onclick="filterPrograms('digital')">Digital Skills</button>
+                <button class="category-tab" onclick="filterPrograms('advanced')">Advanced</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Programs Grid -->
+    <div class="programs-section">
+        <div class="sec-inner">
+            <div class="programs-grid" id="programsGrid">
+                <!-- Program Card 1 - Career Readiness Bootcamp -->
+                <div class="program-card" data-category="foundation">
+                    <div class="program-image">
+                        <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2065&q=80" alt="Career Readiness Bootcamp">
+                        <span class="program-badge">Most Popular</span>
+                    </div>
+                    <div class="program-content">
+                        <div class="program-meta">
+                            <span class="program-tag">Foundation</span>
+                            <span class="program-tag">3 Weeks</span>
+                        </div>
+                        <h3>Career Readiness Bootcamp</h3>
+                        <p>Our most popular program. An intensive 3-week training covering everything a young Nigerian needs to confidently enter the job market and stand out from the competition.</p>
+                        <ul class="program-features">
+                            <li>Professional CV & cover letter writing</li>
+                            <li>Interview technique & mock interviews</li>
+                            <li>Workplace communication & ethics</li>
+                            <li>Personal branding & first impressions</li>
+                            <li>LinkedIn profile optimization</li>
+                        </ul>
+                        <div class="program-footer">
+                            <span class="program-duration">Next cohort: April 7, 2026</span>
+                            <a class="btn-orange" onclick="navigateTo('contact')">Apply Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Program Card 2 - Digital Skills for Work -->
+                <div class="program-card" data-category="digital">
+                    <div class="program-image">
+                        <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Digital Skills for Work">
+                        <span class="program-badge">High Demand</span>
+                    </div>
+                    <div class="program-content">
+                        <div class="program-meta">
+                            <span class="program-tag">Digital</span>
+                            <span class="program-tag">4 Weeks</span>
+                        </div>
+                        <h3>Digital Skills for Work</h3>
+                        <p>In 2026, digital literacy is a baseline requirement for most jobs. This program gives participants the technical foundations every employer expects — and more.</p>
+                        <ul class="program-features">
+                            <li>Microsoft Word, Excel & PowerPoint</li>
+                            <li>Google Workspace & email etiquette</li>
+                            <li>LinkedIn profile optimisation</li>
+                            <li>Basic data entry & spreadsheet management</li>
+                            <li>Digital collaboration tools</li>
+                        </ul>
+                        <div class="program-footer">
+                            <span class="program-duration">Next cohort: March 17, 2026</span>
+                            <a class="btn-orange" onclick="navigateTo('contact')">Apply Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Program Card 3 - Employer Connect Program -->
+                <div class="program-card" data-category="advanced">
+                    <div class="program-image">
+                        <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" alt="Employer Connect Program">
+                        <span class="program-badge">Networking</span>
+                    </div>
+                    <div class="program-content">
+                        <div class="program-meta">
+                            <span class="program-tag">Advanced</span>
+                            <span class="program-tag">Ongoing</span>
+                        </div>
+                        <h3>Employer Connect Program</h3>
+                        <p>Direct access to 140+ employer and NGO partners through quarterly job fairs, site visits, speed networking, and one-on-one placement support.</p>
+                        <ul class="program-features">
+                            <li>Quarterly job fairs in Abuja</li>
+                            <li>Employer site visits & open days</li>
+                            <li>Direct CV submission to hiring managers</li>
+                            <li>Post-placement follow-up & support</li>
+                            <li>Alumni networking events</li>
+                        </ul>
+                        <div class="program-footer">
+                            <span class="program-duration">Next event: March 28, 2026</span>
+                            <a class="btn-orange" onclick="navigateTo('contact')">Register →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Program Card 4 - Public Speaking & Confidence -->
+                <div class="program-card" data-category="foundation">
+                    <div class="program-image">
+                        <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Public Speaking Workshop">
+                    </div>
+                    <div class="program-content">
+                        <div class="program-meta">
+                            <span class="program-tag">Foundation</span>
+                            <span class="program-tag">2 Weeks</span>
+                        </div>
+                        <h3>Public Speaking & Confidence</h3>
+                        <p>A targeted workshop for participants who struggle with presentation anxiety, communication confidence, or speaking in formal professional settings.</p>
+                        <ul class="program-features">
+                            <li>Overcoming public speaking anxiety</li>
+                            <li>Commanding presence & body language</li>
+                            <li>Formal presentation techniques</li>
+                            <li>Live practice with expert feedback</li>
+                            <li>Impromptu speaking exercises</li>
+                        </ul>
+                        <div class="program-footer">
+                            <span class="program-duration">Next cohort: April 14, 2026</span>
+                            <a class="btn-orange" onclick="navigateTo('contact')">Apply Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Program Card 5 - Entrepreneurship Pathway -->
+                <div class="program-card" data-category="advanced">
+                    <div class="program-image">
+                        <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Entrepreneurship Pathway">
+                    </div>
+                    <div class="program-content">
+                        <div class="program-meta">
+                            <span class="program-tag">Advanced</span>
+                            <span class="program-tag">6 Weeks</span>
+                        </div>
+                        <h3>Entrepreneurship Pathway</h3>
+                        <p>For participants who want to create their own opportunities. Covers business planning, customer acquisition, financial literacy, and connecting with Abuja's startup ecosystem.</p>
+                        <ul class="program-features">
+                            <li>Business idea validation & planning</li>
+                            <li>Financial literacy & bookkeeping basics</li>
+                            <li>Customer acquisition & marketing</li>
+                            <li>Seed funding network access</li>
+                            <li>Legal basics for small businesses</li>
+                        </ul>
+                        <div class="program-footer">
+                            <span class="program-duration">Next cohort: May 5, 2026</span>
+                            <a class="btn-orange" onclick="navigateTo('contact')">Apply Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Program Card 6 - Career Mentorship Program -->
+                <div class="program-card" data-category="advanced">
+                    <div class="program-image">
+                        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80" alt="Career Mentorship">
+                    </div>
+                    <div class="program-content">
+                        <div class="program-meta">
+                            <span class="program-tag">Advanced</span>
+                            <span class="program-tag">6 Months</span>
+                        </div>
+                        <h3>Career Mentorship Program</h3>
+                        <p>One-on-one matching with experienced professionals and alumni in your desired field. Monthly sessions, goal-setting, and accountability over six months.</p>
+                        <ul class="program-features">
+                            <li>Personalised mentor matching</li>
+                            <li>Monthly 1-on-1 career sessions</li>
+                            <li>Goal-setting & accountability tracking</li>
+                            <li>Alumni network & peer community</li>
+                            <li>Industry insights & guidance</li>
+                        </ul>
+                        <div class="program-footer">
+                            <span class="program-duration">Applications open year-round</span>
+                            <a class="btn-orange" onclick="navigateTo('contact')">Apply Now →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- How It Works Section -->
+    <div class="how-it-works">
+        <div class="sec-inner">
+            <div class="tag" style="color:#FF9A6C;">Simple Process</div>
+            <h2 class="sec-title" style="color:var(--white);">How to Apply</h2>
+            <p class="sec-sub" style="color:rgba(255,255,255,0.6);">Getting started is simple. Most applicants complete the process in under 15 minutes.</p>
+            
+            <div class="steps-grid">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <h3>Apply Online</h3>
+                    <p>Fill in the short application form on our contact page. No experience or qualifications required.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <h3>Short Screening</h3>
+                    <p>We'll call you within 48 hours for a brief 10-minute conversation to understand your goals.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <h3>Join a Cohort</h3>
+                    <p>You're assigned to the next available cohort. Programs run monthly from our Abuja training centre.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">4</div>
+                    <h3>Get Placed</h3>
+                    <p>After training, you get full access to our Employer Connect network and placement support team.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <div class="faq-section">
+        <div class="sec-inner">
+            <div class="tag">Common Questions</div>
+            <h2 class="sec-title">Frequently Asked Questions</h2>
+            <p class="sec-sub">Everything you need to know about our programs.</p>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Are these programs really free?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! All our core programs are completely free for eligible participants. We're funded by donations and grants to ensure that cost is never a barrier to accessing quality employability training.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Who is eligible to apply?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Any Nigerian youth aged 18-35 residing in the FCT is eligible to apply. No formal qualifications are required - just a willingness to learn and build your career.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>What is the time commitment?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Most programs run 2-6 weeks with sessions held 3 times per week, 3-4 hours per session. We accommodate working participants with evening and weekend options.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Do you guarantee job placement?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>While we don't guarantee placement, 89% of our graduates find employment within 6 months of completing our programs, thanks to our strong employer network and support system.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="cta-band">
+        <div class="sec-inner">
+            <h2>Ready to Start Your Journey?</h2>
+            <p>Applications for our April 2026 cohorts are now open. Spaces fill quickly.</p>
+            <div class="cta-btns">
+                <a class="btn-black" onclick="navigateTo('contact')">Apply Now — It's Free</a>
+                <a class="btn-outline" onclick="navigateTo('impact')">See Our Impact</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo">
+                    <div class="logo" style="cursor:default;">
+                        <img src="assets/images/tfes-logo.jpg" alt="TFES Foundation Logo" class="logo-img" style="filter: brightness(0) invert(1);">
+                    </div>
+                </div>
+                <p class="footer-desc">Equipping young Nigerians with the skills, confidence, and connections to build meaningful careers. Based in Abuja, FCT.</p>
+                <div class="footer-socials">
+                    <div class="soc">𝕏</div>
+                    <div class="soc">in</div>
+                    <div class="soc">f</div>
+                    <div class="soc">▶</div>
+                </div>
+            </div>
+            <div class="fcol">
+                <h4>Foundation</h4>
+                <ul>
+                    <li><a onclick="navigateTo('about')">About Us</a></li>
+                    <li><a onclick="navigateTo('about')">Our Team</a></li>
+                    <li><a onclick="navigateTo('impact')">Our Impact</a></li>
+                    <li><a>Annual Reports</a></li>
+                </ul>
+            </div>
+            <div class="fcol">
+                <h4>Programs</h4>
+                <ul>
+                    <li><a onclick="navigateTo('programs')">Career Bootcamp</a></li>
+                    <li><a onclick="navigateTo('programs')">Digital Skills</a></li>
+                    <li><a onclick="navigateTo('programs')">Employer Connect</a></li>
+                    <li><a onclick="navigateTo('programs')">Mentorship</a></li>
+                </ul>
+            </div>
+            <div class="fcol">
+                <h4>Get Involved</h4>
+                <ul>
+                    <li><a onclick="navigateTo('donate')">Donate</a></li>
+                    <li><a onclick="navigateTo('contact')">Contact Us</a></li>
+                    <li><a>Partner With Us</a></li>
+                    <li><a onclick="navigateTo('blog')">Blog</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Teach For Employability Skills Foundation. All rights reserved.</p>
+            <p>Plot 14, Wuse Zone 5, Abuja, FCT, Nigeria</p>
+        </div>
+    </footer>
+</div>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/programs.js"></script>
+</body>
+</html>

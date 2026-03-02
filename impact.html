@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Impact | Teach For Employability Skills Foundation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/impact.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar">
+    <div class="logo" onclick="navigateTo('index')">
+        <img src="assets/images/tfes-logo.jpg" alt="Teach For Employability Skills Foundation Logo" class="logo-img">
+    </div>
+    <ul class="nav-links" id="navLinks">
+        <li><a onclick="navigateTo('index')">Home</a></li>
+        <li><a onclick="navigateTo('about')">About Us</a></li>
+        <li><a onclick="navigateTo('programs')">Our Programs</a></li>
+        <li><a onclick="navigateTo('impact')" class="active">Our Impact</a></li>
+        <li><a onclick="navigateTo('blog')">Blog</a></li>
+        <li><a onclick="navigateTo('calendar')">Training Calendar</a></li>
+        <li><a onclick="navigateTo('contact')">Contact</a></li>
+        <li><a onclick="navigateTo('donate')" class="nav-donate">Donate</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+    </button>
+</nav>
+<div class="mob-menu" id="mobMenu">
+    <a onclick="navigateTo('index');closeMob()">Home</a>
+    <a onclick="navigateTo('about');closeMob()">About Us</a>
+    <a onclick="navigateTo('programs');closeMob()">Our Programs</a>
+    <a onclick="navigateTo('impact');closeMob()">Our Impact</a>
+    <a onclick="navigateTo('blog');closeMob()">Blog</a>
+    <a onclick="navigateTo('calendar');closeMob()">Training Calendar</a>
+    <a onclick="navigateTo('contact');closeMob()">Contact Us</a>
+    <a onclick="navigateTo('donate');closeMob()" style="color:var(--orange);font-weight:700;">Donate Now</a>
+</div>
+
+<!-- IMPACT PAGE CONTENT -->
+<div class="page active" id="page-impact">
+    <!-- Page Hero -->
+    <div class="page-hero" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80'); background-size: cover; background-position: center;">
+        <div class="page-hero-inner">
+            <div class="breadcrumb" onclick="navigateTo('index')">Home / <span>Our Impact</span></div>
+            <h1>Numbers Don't Lie.<br>Lives Don't Lie Either.</h1>
+            <p>Since 2019, we've been measuring what matters — not just outputs, but genuine, lasting change in young Nigerians' lives and careers.</p>
+        </div>
+    </div>
+
+    <!-- Impact Stats Section -->
+    <div class="impact-stats-section">
+        <div class="sec-inner">
+            <div class="tag">By The Numbers</div>
+            <h2 class="sec-title">Our Impact at a Glance</h2>
+            <p class="sec-sub">Real results from real people. Here's what we've achieved together.</p>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">5,200+</div>
+                    <div class="stat-label">Youth Trained</div>
+                    <div class="stat-desc">Since 2019</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">89%</div>
+                    <div class="stat-label">Job Placement Rate</div>
+                    <div class="stat-desc">Within 6 months of graduation</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">140+</div>
+                    <div class="stat-label">Employer Partners</div>
+                    <div class="stat-desc">Across Nigeria</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">₦2.1B</div>
+                    <div class="stat-label">Estimated Annual Earnings</div>
+                    <div class="stat-desc">Combined alumni salary in 2025</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">65%</div>
+                    <div class="stat-label">Female Participants</div>
+                    <div class="stat-desc">Promoting gender equality</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">94%</div>
+                    <div class="stat-label">Program Completion Rate</div>
+                    <div class="stat-desc">One of the highest in Nigeria</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">22</div>
+                    <div class="stat-label">LGAs Covered</div>
+                    <div class="stat-desc">Across FCT and neighboring states</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">1,200+</div>
+                    <div class="stat-label">Active Alumni</div>
+                    <div class="stat-desc">Giving back as mentors</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Stories Section -->
+    <div class="stories-section">
+        <div class="sec-inner">
+            <div class="tag">Real Transformations</div>
+            <h2 class="sec-title">Stories of Change</h2>
+            <p class="sec-sub">Behind every statistic is a real person whose life moved forward. Here are some of their stories.</p>
+            
+            <div class="stories-grid">
+                <!-- Story 1 -->
+                <div class="story-card">
+                    <div class="story-accent"></div>
+                    <div class="story-content">
+                        <span class="story-category">Career Bootcamp · 2024</span>
+                        <h3>"I went from 14 months of unemployment to a full-time role in 7 weeks."</h3>
+                        <p>Adaeze had applied to over 50 jobs before joining our Career Readiness Bootcamp. After three weeks of intensive training — CV rewrite, mock interviews, and professional communication coaching — she received her first ever interview invitation. She was offered the role on the spot.</p>
+                        <div class="story-author">
+                            <div class="story-author-img">
+                                <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" alt="Adaeze Okafor">
+                            </div>
+                            <div class="story-author-info">
+                                <h4>Adaeze Okafor</h4>
+                                <p>Marketing Associate · Abuja</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Story 2 -->
+                <div class="story-card">
+                    <div class="story-accent"></div>
+                    <div class="story-content">
+                        <span class="story-category">Digital Skills · 2024</span>
+                        <h3>"I didn't know what LinkedIn was. Now recruiters message me weekly."</h3>
+                        <p>Emmanuel joined our Digital Skills for Work program with basic phone literacy and no professional online presence. Four weeks later, he had a fully optimised LinkedIn profile, a working knowledge of Google Workspace, and a data entry certification. He was hired through a LinkedIn message three months later.</p>
+                        <div class="story-author">
+                            <div class="story-author-img">
+                                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" alt="Emmanuel Bello">
+                            </div>
+                            <div class="story-author-info">
+                                <h4>Emmanuel Bello</h4>
+                                <p>Data Analyst · Tech Startup, Abuja</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Story 3 -->
+                <div class="story-card">
+                    <div class="story-accent"></div>
+                    <div class="story-content">
+                        <span class="story-category">Employer Connect · 2025</span>
+                        <h3>"I shook the hand of my future employer at the TFESF job fair."</h3>
+                        <p>Fatima had completed her HND in Business Administration but had never attended a professional networking event. At our quarterly Employer Connect Job Fair, she introduced herself to the HR Manager of a government agency. Two weeks and two interviews later, she received a formal offer letter.</p>
+                        <div class="story-author">
+                            <div class="story-author-img">
+                                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1961&q=80" alt="Fatima Al-Hassan">
+                            </div>
+                            <div class="story-author-info">
+                                <h4>Fatima Al-Hassan</h4>
+                                <p>HR Associate · FCDA, Abuja</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Story 4 -->
+                <div class="story-card">
+                    <div class="story-accent"></div>
+                    <div class="story-content">
+                        <span class="story-category">Entrepreneurship · 2025</span>
+                        <h3>"TFESF didn't just help me find a job — it helped me create three."</h3>
+                        <p>After failing to secure employment, Chidera enrolled in our Entrepreneurship Pathway program. With business planning support and access to our seed funding network, he launched a logistics micro-business in Kubwa. Today, he employs three staff and is expanding into Nasarawa State.</p>
+                        <div class="story-author">
+                            <div class="story-author-img">
+                                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" alt="Chidera Nwosu">
+                            </div>
+                            <div class="story-author-info">
+                                <h4>Chidera Nwosu</h4>
+                                <p>Founder · SwiftMove Logistics, Abuja</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Impact Map Section -->
+    <div class="map-section">
+        <div class="sec-inner">
+            <div class="tag">Where We Work</div>
+            <h2 class="sec-title">Reaching Across the FCT</h2>
+            <p class="sec-sub">Our programs reach youth from all 6 Area Councils of the Federal Capital Territory.</p>
+            
+            <div class="map-container">
+                <div class="map-image">
+                    <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2074&q=80" alt="Map of Abuja showing coverage areas">
+                </div>
+                <div class="map-stats">
+                    <div class="map-stat-item">
+                        <div class="map-stat-number">6</div>
+                        <div class="map-stat-label">Area Councils</div>
+                    </div>
+                    <div class="map-stat-item">
+                        <div class="map-stat-number">22</div>
+                        <div class="map-stat-label">LGAs Covered</div>
+                    </div>
+                    <div class="map-stat-item">
+                        <div class="map-stat-number">45km</div>
+                        <div class="map-stat-label">Average Travel Distance</div>
+                    </div>
+                    <div class="map-stat-item">
+                        <div class="map-stat-number">100%</div>
+                        <div class="map-stat-label">Free Transportation</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Testimonials Section -->
+    <div class="video-section">
+        <div class="sec-inner">
+            <div class="tag" style="color:#FF9A6C;">Hear Their Voices</div>
+            <h2 class="sec-title" style="color:var(--white);">Video Testimonials</h2>
+            <p class="sec-sub" style="color:rgba(255,255,255,0.6);">Watch our graduates share their journeys in their own words.</p>
+            
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-thumbnail" onclick="playVideo('story1')">
+                        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" alt="Adaeze's Story">
+                        <div class="play-button">▶</div>
+                    </div>
+                    <div class="video-info">
+                        <h4>Adaeze's Journey</h4>
+                        <p>From unemployment to Marketing Associate</p>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" onclick="playVideo('story2')">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" alt="Emmanuel's Story">
+                        <div class="play-button">▶</div>
+                    </div>
+                    <div class="video-info">
+                        <h4>Emmanuel's Story</h4>
+                        <p>Digital Skills changed my life</p>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" onclick="playVideo('story3')">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1961&q=80" alt="Fatima's Story">
+                        <div class="play-button">▶</div>
+                    </div>
+                    <div class="video-info">
+                        <h4>Fatima's Success</h4>
+                        <p>Landing her dream job at FCDA</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Partners Section -->
+    <div class="partners-section">
+        <div class="sec-inner">
+            <div class="tag">Our Network</div>
+            <h2 class="sec-title">Trusted Partners</h2>
+            <p class="sec-sub">We work with leading employers, NGOs, and government bodies across Abuja and the FCT to place our graduates into real roles.</p>
+            
+            <div class="partners-grid">
+                <span class="partner-item">FCDA</span>
+                <span class="partner-item">Abuja Tech Hub</span>
+                <span class="partner-item">GTBank</span>
+                <span class="partner-item">NYSC FCT</span>
+                <span class="partner-item">NDE Abuja</span>
+                <span class="partner-item">Sterling Bank</span>
+                <span class="partner-item">Huawei Nigeria</span>
+                <span class="partner-item">UN Women</span>
+                <span class="partner-item">Stanbic IBTC</span>
+                <span class="partner-item">Airtel Nigeria</span>
+                <span class="partner-item">Access Bank</span>
+                <span class="partner-item">First Bank</span>
+                <span class="partner-item">UBA</span>
+                <span class="partner-item">MTN Nigeria</span>
+                <span class="partner-item">Glo</span>
+                <span class="partner-item">9mobile</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Annual Reports Section -->
+    <div class="reports-section">
+        <div class="sec-inner">
+            <div class="tag">Transparency</div>
+            <h2 class="sec-title">Annual Reports</h2>
+            <p class="sec-sub">We believe in radical transparency. Download our annual reports to see exactly how we're making an impact.</p>
+            
+            <div class="reports-grid">
+                <div class="report-card">
+                    <div class="report-icon">📊</div>
+                    <h3>2025 Impact Report</h3>
+                    <p>Our latest annual report with comprehensive data on our programs, outcomes, and financials.</p>
+                    <a href="#" class="report-link">Download PDF →</a>
+                </div>
+                <div class="report-card">
+                    <div class="report-icon">📈</div>
+                    <h3>2024 Annual Report</h3>
+                    <p>Detailed analysis of our growth, partnerships, and the lives we touched in 2024.</p>
+                    <a href="#" class="report-link">Download PDF →</a>
+                </div>
+                <div class="report-card">
+                    <div class="report-icon">📋</div>
+                    <h3>2023 Impact Summary</h3>
+                    <p>A snapshot of our key achievements and milestones from our fourth year of operation.</p>
+                    <a href="#" class="report-link">Download PDF →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="cta-band">
+        <div class="sec-inner">
+            <h2>Help Us Go Further</h2>
+            <p>Every donation directly funds a training seat, a mentor session, or a job placement for a young Nigerian.</p>
+            <div class="cta-btns">
+                <a class="btn-black" onclick="navigateTo('donate')">Donate Now</a>
+                <a class="btn-outline" onclick="navigateTo('contact')">Become a Partner</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo">
+                    <div class="logo" style="cursor:default;">
+                        <img src="assets/images/tfes-logo.jpg" alt="TFES Foundation Logo" class="logo-img" style="filter: brightness(0) invert(1);">
+                    </div>
+                </div>
+                <p class="footer-desc">Equipping young Nigerians with the skills, confidence, and connections to build meaningful careers. Based in Abuja, FCT.</p>
+                <div class="footer-socials">
+                    <div class="soc">𝕏</div>
+                    <div class="soc">in</div>
+                    <div class="soc">f</div>
+                    <div class="soc">▶</div>
+                </div>
+            </div>
+            <div class="fcol">
+                <h4>Foundation</h4>
+                <ul>
+                    <li><a onclick="navigateTo('about')">About Us</a></li>
+                    <li><a onclick="navigateTo('about')">Our Team</a></li>
+                    <li><a onclick="navigateTo('impact')">Our Impact</a></li>
+                    <li><a>Annual Reports</a></li>
+                </ul>
+            </div>
+            <div class="fcol">
+                <h4>Programs</h4>
+                <ul>
+                    <li><a onclick="navigateTo('programs')">Career Bootcamp</a></li>
+                    <li><a onclick="navigateTo('programs')">Digital Skills</a></li>
+                    <li><a onclick="navigateTo('programs')">Employer Connect</a></li>
+                    <li><a onclick="navigateTo('programs')">Mentorship</a></li>
+                </ul>
+            </div>
+            <div class="fcol">
+                <h4>Get Involved</h4>
+                <ul>
+                    <li><a onclick="navigateTo('donate')">Donate</a></li>
+                    <li><a onclick="navigateTo('contact')">Contact Us</a></li>
+                    <li><a>Partner With Us</a></li>
+                    <li><a onclick="navigateTo('blog')">Blog</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Teach For Employability Skills Foundation. All rights reserved.</p>
+            <p>Plot 14, Wuse Zone 5, Abuja, FCT, Nigeria</p>
+        </div>
+    </footer>
+</div>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/impact.js"></script>
+</body>
+</html>
